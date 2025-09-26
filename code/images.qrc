@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>image/BurnToolPro.ico</file>
+        <file>image/ic_invert_selection_lined.png</file>
+        <file>image/ic_minus_circle_lined.png</file>
+        <file>image/ic_plus_lined.png</file>
+        <file>image/ic_select_all_lined.png</file>
+        <file>image/ic_minus_lined.png</file>
+    </qresource>
+</RCC>
