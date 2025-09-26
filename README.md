@@ -1,39 +1,15 @@
-# fbb_burntool
+# 项目简介
+本工程是海思提供的burntool工具的源码，主要用于烧写固件包，支持串口，usb，jlink，网口等方式
 
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
+# 环境安装说明
 
-#### 软件架构
-软件架构说明
-
-
-#### 安装教程
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+本工程使用qt 5.15.2编译，从qt官网下载qt在线安装包qt-online-installer-windows-x64-4.10.0.exe
+在线安装包参考网上安装方法，特别注意5.15.2需要勾选如图配置才会显示
+ ![](./readme/images/burntoolreadme1.png)
+本工程使用mingw64编译酌情安装其余组件
+ ![](./readme/images/burntoolreadme2.png)
+安装完成后使用qt creator打开项目文件code/BurnTool.pro直接编译即可
 
 
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+# 配置文件说明
+output\configure文件夹存放的是配置信息，需要拷贝到burntool.exe同级目录中，例如build-BurnTool-Qt_5_15_2_mingw73_64-Debug\debug\configure中

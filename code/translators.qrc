@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/translator"/>
+    <qresource prefix="/">
+        <file>CNBurnTool.qm</file>
+    </qresource>
+</RCC>
